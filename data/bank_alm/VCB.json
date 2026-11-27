@@ -1341,20 +1341,20 @@
       "von_cg": 25094.052
     },
     "2025-Q4": {
-      "total_assets": 2442279.166,
-      "equity": 224558.726,
+      "total_assets": 2442324.081,
+      "equity": 224587.75,
       "customer_deposits": 1672534.846,
       "cash": 15542.769,
       "sbv_dep": 37445.504,
       "bank_dep": 522474.362,
       "interbank_liab": 321158.102,
-      "loans": 1648549.996,
+      "loans": 1648545.284,
       "bonds_issued": 27101.221,
       "inv_sec_bs": 162104.164,
       "tctd_dep": 305902.847,
-      "kbnn_dep": 33530.837,
+      "kbnn_dep": 33580.416,
       "kbnn_loan": 160128.325,
-      "nii": 16266.825,
+      "nii": 16272.614,
       "tpdn": 0.0,
       "ky_quy": 8366.701,
       "von_cg": 20093.867
@@ -1419,6 +1419,6 @@
   },
   "last_cheap_check": {
     "period_found": "2026-Q3",
-    "checked_at": "2026-11-20T16:55:46+07:00"
+    "checked_at": "2026-11-27T17:20:34+07:00"
   }
 }
