@@ -3,7 +3,7 @@
     "description": "Dữ liệu vĩ mô thô cho dashboard vimo.html — KHÔNG phải kết quả tính toán. Xem template_vimo.py (tính toán) và fetch_macro_data.py (cập nhật tự động). auto_source: 'worldbank'|'imf'|'fred'|'fx_api'|'pe_ratio_api'|'nso_scrape'|'nso_chart_embed'|'sbv_chart'|'vietnambiz'|'market_table'|'news_rss'|'manual' — 'news_rss' là quét RSS tin tức tìm bài khớp từ khóa (chỉ ghi khi có tin mới, phần lớn lần chạy sẽ không đổi); 'manual' nghĩa là cần cập nhật định kỳ qua nghiên cứu thủ công, KHÔNG tự động refresh khi chạy Action.",
     "seeded_at": "2026-07-12",
     "seed_method": "WebSearch/WebFetch + curl trực tiếp trong phiên làm việc Claude Code — mọi điểm dữ liệu đều có source_url thật, không estimate.",
-    "last_auto_update": "2026-12-12 02:11",
+    "last_auto_update": "2026-12-18 15:39",
     "scorecard_history": [
       {
         "date": "2026-05-10",
@@ -274,6 +274,12 @@
         "total": 1,
         "valuation_label": "Rẻ/Hấp dẫn",
         "decision_label": "Mua tỷ trọng cao"
+      },
+      {
+        "date": "2026-12-18",
+        "total": 4,
+        "valuation_label": "Rẻ/Hấp dẫn",
+        "decision_label": "Mua mạnh"
       }
     ]
   },
@@ -2806,6 +2812,26 @@
         "period": "2026-12-08",
         "value": 4.0,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 5.3,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.3,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 3.3,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 2.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "1 trong 7 kỳ hạn VNIBOR lấy từ cùng bảng sbv.gov.vn/vi/lãi-suất1 với interbank_rate_3m — tách riêng để vẽ chart so sánh nhiều kỳ hạn (giống kiểu trình bày tham khảo từ vimo.cuthongthai.vn). Tham chiếu hiển thị, không tính vào Scorecard (đã có interbank_rate_3m đại diện nhóm).",
@@ -3472,6 +3498,26 @@
         "period": "2026-12-08",
         "value": 4.4,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 5.5,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.6,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.1,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 2.65,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Xem ghi chú interbank_rate_on — cùng nguồn, cùng mục đích so sánh đa kỳ hạn.",
@@ -4138,6 +4184,26 @@
         "period": "2026-12-08",
         "value": 4.6,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 5.6,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 5.6,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 5.35,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 5.35,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Xem ghi chú interbank_rate_on — cùng nguồn, cùng mục đích so sánh đa kỳ hạn.",
@@ -4804,6 +4870,26 @@
         "period": "2026-12-08",
         "value": 7.2,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 8.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 8.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 8.2,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 8.4,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Xem ghi chú interbank_rate_on — cùng nguồn, cùng mục đích so sánh đa kỳ hạn.",
@@ -5422,6 +5508,26 @@
         "period": "2026-12-08",
         "value": 4.5,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.5,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.5,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.5,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.5,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "QUAN TRỌNG — KHÔNG PHẢI cung tiền M2: OMO (Nghiệp vụ thị trường mở) là công cụ NHNN BƠM/HÚT THANH KHOẢN NGẮN HẠN (7/35/63 ngày) tại thị trường LIÊN NGÂN HÀNG (thị trường 2) — mục đích khơi thông tắc nghẽn dòng vốn tức thời giữa các TCTD, KHÔNG làm thay đổi tổng cung tiền dài hạn trong nền kinh tế (đó là vai trò của M2/tín dụng). Tác động lan tỏa dần từ thị trường 2 sang thị trường 1 (lãi suất huy động/cho vay DN & dân cư) qua KÊNH TRUYỀN DẪN lãi suất liên ngân hàng — không tức thời, không trực tiếp 1-1. Theo dõi OMO cùng lúc với lãi suất liên ngân hàng (interbank_rate_3m) để thấy áp lực thanh khoản hệ thống thực sự đang tăng hay giảm. Nguồn: sbv.gov.vn (bảng kết quả đấu thầu OMO, tự động cập nhật + tích lũy mỗi lần Action chạy). CAP NHAT 2026-07-30: chuyen nguon tu SBV (tuan, snapshot) sang VIRA (ngay that, xem fetch_vira_bulletin trong fetch_macro_data.py) de dong bo voi cac chi bao lai suat khac, tranh tron dinh dang tuan/ngay gay sai truc thoi gian.",
@@ -5543,6 +5649,11 @@
         "period": "2026-W50",
         "value": 5.4,
         "source_url": "https://www.vietcombank.com.vn/vi-VN/api/interestrates?accountType=Personal"
+      },
+      {
+        "period": "2026-W51",
+        "value": 5.4,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/api/interestrates?accountType=Personal"
       }
     ],
     "note": "Nguồn: API JSON thật của Vietcombank (vietcombank.com.vn/vi-VN/api/interestrates?accountType=Personal, field tenor='12-months'/currencyCode='VND'/tenorType='Savings') — tự động cập nhật + tích lũy điểm mới mỗi lần Action chạy. 'lower=better' mang tính quy ước (giống các lãi suất khác trong dashboard) — thực ra lãi suất huy động tăng có thể là tín hiệu TỐT (thu hút tiết kiệm) hoặc XẤU (ngân hàng cạnh tranh thanh khoản), không kết luận một chiều — CHỈ BÁO THAM CHIẾU, không tính vào Scorecard 5 nhóm. Đã khảo sát nhưng KHÔNG tìm được nguồn ổn định cho lãi suất cho vay SXKD/mua nhà của VCB (không có endpoint tương ứng).",
@@ -5592,6 +5703,11 @@
       },
       {
         "period": "2026-W50",
+        "value": 5.4,
+        "source_url": "https://www.vietinbank.vn/lai-suat-khcn"
+      },
+      {
+        "period": "2026-W51",
         "value": 5.4,
         "source_url": "https://www.vietinbank.vn/lai-suat-khcn"
       }
@@ -6258,6 +6374,11 @@
         "period": "2025-09",
         "value": 15.31,
         "source_url": "https://data.vietnambiz.vn/currency-interest-rate"
+      },
+      {
+        "period": "2026-09",
+        "value": 11.78,
+        "source_url": "https://data.vietnambiz.vn/currency-interest-rate"
       }
     ],
     "note": "QUAN TRỌNG để đối chiếu với credit_growth: khi tín dụng tăng NHANH HƠN huy động vốn, hệ thống ngân hàng phải cạnh tranh huy động mạnh hơn để bù đắp — biểu hiện qua lãi suất huy động THỰC TẾ/THỎA THUẬN thường cao hơn hẳn biểu niêm yết công khai (xem deposit_rate_negotiated_max). Theo NSO (nso.gov.vn, báo cáo KT-XH Quý II & 6T/2026, https://www.nso.gov.vn/bai-top/2026/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-ii-va-sau-thang-dau-nam-2026/): tính đến 26/6/2026, huy động vốn TCTD tăng 5,02% trong khi tín dụng nền kinh tế tăng 7,41% (cùng thước đo YTD) — tín dụng vượt huy động ~1,48 lần, xác nhận độc lập với DSC Research (báo cáo T6/2026: 'tín dụng tăng gấp gần 1,5 lần tốc độ huy động vốn') và VnExpress (15/6/2026: tín dụng +6,38% YTD vs huy động +4,3% YTD, nguồn: https://vnexpress.net/lai-suat-thoa-thuan-cham-moc-9-mot-nam-5094761.html). Nguồn auto-update (data.vietnambiz.vn) là chuỗi YoY, khác thước đo YTD của 3 nguồn trên — không cộng gộp trực tiếp, chỉ dùng để theo dõi XU HƯỚNG khoảng cách qua các kỳ.",
@@ -6377,6 +6498,11 @@
       },
       {
         "period": "2026-W50",
+        "value": 7.15,
+        "source_url": "https://24hmoney.vn/lai-suat-gui-ngan-hang"
+      },
+      {
+        "period": "2026-W51",
         "value": 7.15,
         "source_url": "https://24hmoney.vn/lai-suat-gui-ngan-hang"
       }
@@ -6499,6 +6625,11 @@
       {
         "period": "2026-W50",
         "value": 6.15,
+        "source_url": "https://24hmoney.vn/lai-suat-gui-ngan-hang"
+      },
+      {
+        "period": "2026-W51",
+        "value": 6.13,
         "source_url": "https://24hmoney.vn/lai-suat-gui-ngan-hang"
       }
     ],
@@ -6802,7 +6933,7 @@
       },
       {
         "period": "2026-12",
-        "value": 26085.88,
+        "value": 26071.97,
         "source_url": "https://api.exchangerate-api.com/v4/latest/USD"
       }
     ],
@@ -7471,31 +7602,6 @@
     "auto_source": "fred",
     "series": [
       {
-        "period": "2026-11-23",
-        "value": 91.2,
-        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-      },
-      {
-        "period": "2026-11-24",
-        "value": 91.8,
-        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-      },
-      {
-        "period": "2026-11-25",
-        "value": 96.11,
-        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-      },
-      {
-        "period": "2026-11-26",
-        "value": 98.14,
-        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-      },
-      {
-        "period": "2026-11-27",
-        "value": 99.91,
-        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-      },
-      {
         "period": "2026-11-30",
         "value": 99.13,
         "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
@@ -7529,6 +7635,31 @@
         "period": "2026-12-08",
         "value": 101.36,
         "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      {
+        "period": "2026-12-09",
+        "value": 95.7,
+        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      {
+        "period": "2026-12-10",
+        "value": 90.83,
+        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 84.37,
+        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 84.28,
+        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 83.33,
+        "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       }
     ],
     "note": "FRED API (series DCOILBRENTEU, giá cuối quý gần nhất có dữ liệu). Điểm 2026-Q1 (126.69) là mức tăng đột biến thật theo FRED — có thể liên quan biến động địa chính trị đầu 2026, cần chú thích rõ trong PDF/dashboard, không phải lỗi dữ liệu.",
@@ -7541,31 +7672,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-19",
-        "value": 123.53,
-        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-      },
-      {
-        "period": "2026-11-20",
-        "value": 123.6,
-        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-      },
-      {
-        "period": "2026-11-23",
-        "value": 124.04,
-        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-      },
-      {
-        "period": "2026-11-24",
-        "value": 124.0,
-        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-      },
-      {
-        "period": "2026-11-25",
-        "value": 124.1,
-        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-      },
       {
         "period": "2026-11-27",
         "value": 123.99,
@@ -7594,6 +7700,31 @@
       {
         "period": "2026-12-04",
         "value": 124.59,
+        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      },
+      {
+        "period": "2026-12-07",
+        "value": 124.58,
+        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      },
+      {
+        "period": "2026-12-08",
+        "value": 124.74,
+        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      },
+      {
+        "period": "2026-12-09",
+        "value": 124.56,
+        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      },
+      {
+        "period": "2026-12-10",
+        "value": 125.2,
+        "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 125.16,
         "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
       }
     ],
@@ -7685,7 +7816,7 @@
       },
       {
         "period": "2026-12",
-        "value": 9.522463283044086,
+        "value": 9.483905835127542,
         "source_url": "https://raw.githubusercontent.com/Truongutc/AIC---chart-nganh/main/Output/finance/VNINDEX_NONVIN.json"
       }
     ],
@@ -7726,7 +7857,7 @@
       },
       {
         "period": "2026-12",
-        "value": 1.4936401206912193,
+        "value": 1.4875923498278338,
         "source_url": "https://raw.githubusercontent.com/Truongutc/AIC---chart-nganh/main/Output/finance/VNINDEX_NONVIN.json"
       }
     ],
@@ -8497,6 +8628,11 @@
         "period": "2026-12-11",
         "value": -734.25,
         "source_url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataGDNN/GDNuocNgoai.ashx?TradeCenter=hose&Date=12/12/2026"
+      },
+      {
+        "period": "2026-12-18",
+        "value": 0.0,
+        "source_url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataGDNN/GDNuocNgoai.ashx?TradeCenter=hose&Date=18/12/2026"
       }
     ],
     "note": "Auto-scrape endpoint nội bộ cafef.vn (Ajax/PageNew/DataGDNN/GDNuocNgoai.ashx, TradeCenter=hose) — KHÔNG phải API public chính thức, có thể ngừng hoạt động bất kỳ lúc nào nếu cafef.vn đổi cấu trúc, nhưng không cần login/key. Trả về NGÀY GIAO DỊCH GẦN NHẤT có dữ liệu (tự lùi qua cuối tuần/nghỉ lễ). Giá trị dương = mua ròng, âm = bán ròng.",
@@ -11324,7 +11460,7 @@
       },
       {
         "period": "2026-12",
-        "value": 10.31,
+        "value": 10.25,
         "source_url": "https://24hmoney.vn/indices/vn-index"
       }
     ],
@@ -11365,7 +11501,7 @@
       },
       {
         "period": "2026-12",
-        "value": 1.77,
+        "value": 1.76,
         "source_url": "https://24hmoney.vn/indices/vn-index"
       }
     ],
@@ -12054,6 +12190,26 @@
         "period": "2026-12-08",
         "value": 3.72,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 3.72,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 3.72,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 3.72,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 3.72,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Lợi suất giao dịch THỨ CẤP trái phiếu Chính phủ (không phải lãi suất trúng thầu sơ cấp KBNN) — nguồn vira.org.vn (Hội Nghiên cứu thị trường liên ngân hàng Việt Nam), bản tin Kinh tế - Tài chính ngày, tự động cập nhật + tích lũy điểm mới mỗi lần Action chạy. Dùng chung 1 nhóm kỳ hạn (3Y/5Y/7Y/10Y/15Y) để vẽ đường cong lợi suất TPCP theo thời gian, đối chiếu với đường cong lãi suất liên ngân hàng VNIBOR (cùng phản ánh chi phí vốn hệ thống nhưng khác kỳ hạn/bản chất người vay: liên ngân hàng là vay giữa các TCTD, TPCP là Chính phủ vay).",
@@ -12720,6 +12876,26 @@
         "period": "2026-12-08",
         "value": 4.22,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.23,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.22,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.23,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.23,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Lợi suất giao dịch THỨ CẤP trái phiếu Chính phủ (không phải lãi suất trúng thầu sơ cấp KBNN) — nguồn vira.org.vn (Hội Nghiên cứu thị trường liên ngân hàng Việt Nam), bản tin Kinh tế - Tài chính ngày, tự động cập nhật + tích lũy điểm mới mỗi lần Action chạy. Dùng chung 1 nhóm kỳ hạn (3Y/5Y/7Y/10Y/15Y) để vẽ đường cong lợi suất TPCP theo thời gian, đối chiếu với đường cong lãi suất liên ngân hàng VNIBOR (cùng phản ánh chi phí vốn hệ thống nhưng khác kỳ hạn/bản chất người vay: liên ngân hàng là vay giữa các TCTD, TPCP là Chính phủ vay).",
@@ -13386,6 +13562,26 @@
         "period": "2026-12-08",
         "value": 4.29,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.29,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.3,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.3,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.3,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Lợi suất giao dịch THỨ CẤP trái phiếu Chính phủ (không phải lãi suất trúng thầu sơ cấp KBNN) — nguồn vira.org.vn (Hội Nghiên cứu thị trường liên ngân hàng Việt Nam), bản tin Kinh tế - Tài chính ngày, tự động cập nhật + tích lũy điểm mới mỗi lần Action chạy. Dùng chung 1 nhóm kỳ hạn (3Y/5Y/7Y/10Y/15Y) để vẽ đường cong lợi suất TPCP theo thời gian, đối chiếu với đường cong lãi suất liên ngân hàng VNIBOR (cùng phản ánh chi phí vốn hệ thống nhưng khác kỳ hạn/bản chất người vay: liên ngân hàng là vay giữa các TCTD, TPCP là Chính phủ vay).",
@@ -14052,6 +14248,26 @@
         "period": "2026-12-08",
         "value": 4.39,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.38,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.38,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.39,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.39,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Lợi suất giao dịch THỨ CẤP trái phiếu Chính phủ (không phải lãi suất trúng thầu sơ cấp KBNN) — nguồn vira.org.vn (Hội Nghiên cứu thị trường liên ngân hàng Việt Nam), bản tin Kinh tế - Tài chính ngày, tự động cập nhật + tích lũy điểm mới mỗi lần Action chạy. Dùng chung 1 nhóm kỳ hạn (3Y/5Y/7Y/10Y/15Y) để vẽ đường cong lợi suất TPCP theo thời gian, đối chiếu với đường cong lãi suất liên ngân hàng VNIBOR (cùng phản ánh chi phí vốn hệ thống nhưng khác kỳ hạn/bản chất người vay: liên ngân hàng là vay giữa các TCTD, TPCP là Chính phủ vay).",
@@ -14718,6 +14934,26 @@
         "period": "2026-12-08",
         "value": 4.54,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.54,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.54,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.54,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.54,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "Lợi suất giao dịch THỨ CẤP trái phiếu Chính phủ (không phải lãi suất trúng thầu sơ cấp KBNN) — nguồn vira.org.vn (Hội Nghiên cứu thị trường liên ngân hàng Việt Nam), bản tin Kinh tế - Tài chính ngày, tự động cập nhật + tích lũy điểm mới mỗi lần Action chạy. Dùng chung 1 nhóm kỳ hạn (3Y/5Y/7Y/10Y/15Y) để vẽ đường cong lợi suất TPCP theo thời gian, đối chiếu với đường cong lãi suất liên ngân hàng VNIBOR (cùng phản ánh chi phí vốn hệ thống nhưng khác kỳ hạn/bản chất người vay: liên ngân hàng là vay giữa các TCTD, TPCP là Chính phủ vay).",
@@ -15364,6 +15600,26 @@
         "period": "2026-12-08",
         "value": 8269.23,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 9290.88,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": -276.63,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": -1178.39,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": -13124.45,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ],
     "note": "QUY ƯỚC DẤU: giá trị DƯƠNG = NHNN BƠM RÒNG thanh khoản qua kênh cầm cố OMO (thầu trúng > đáo hạn); giá trị ÂM = NHNN HÚT RÒNG (đáo hạn > thầu trúng, tình huống PHỔ BIẾN hơn trong giai đoạn theo dõi — không đồng nghĩa NHNN đang thắt chặt chủ động, chỉ là lượng OMO cũ đáo hạn nhiều hơn lượng chào thầu mới). Nguồn: vira.org.vn (bản tin Kinh tế - Tài chính ngày), tự động cập nhật + tích lũy mỗi lần Action chạy. Tham chiếu hiển thị cùng omo_rate_7d (mức lãi suất) — chỉ báo này cho biết CHIỀU/QUY MÔ bơm-hút, omo_rate_7d cho biết MỨC GIÁ của thanh khoản đó.",
@@ -16650,41 +16906,6 @@
     "auto_source": "fred",
     "series": [
       {
-        "period": "2026-11-18",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
-        "period": "2026-11-19",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
-        "period": "2026-11-20",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
-        "period": "2026-11-21",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
-        "period": "2026-11-22",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
-        "period": "2026-11-23",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
-        "period": "2026-11-24",
-        "value": 2.5,
-        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
-      },
-      {
         "period": "2026-11-25",
         "value": 2.5,
         "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
@@ -16768,6 +16989,41 @@
         "period": "2026-12-11",
         "value": 2.5,
         "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-12",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-13",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
+      },
+      {
+        "period": "2026-12-18",
+        "value": 2.5,
+        "source_url": "https://fred.stlouisfed.org/series/ECBDFR"
       }
     ],
     "note": "ECB Deposit Facility Rate (FRED series ECBDFR) — lãi suất NHTW Châu Âu trả cho tiền gửi qua đêm của ngân hàng thương mại, ĐANG LÀ lãi suất điều hành THỰC TẾ quan trọng nhất của ECB từ sau khủng hoảng 2008 (khác Main Refinancing Rate truyền thống) — dùng để đối chiếu xu hướng chính sách tiền tệ Eurozone với Fed.",
@@ -16780,31 +17036,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-06",
-        "value": 3.99,
-        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
-      },
-      {
-        "period": "2026-11-09",
-        "value": 3.98,
-        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 3.98,
-        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
-      },
-      {
-        "period": "2026-11-11",
-        "value": 3.98,
-        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 3.98,
-        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
-      },
       {
         "period": "2026-11-13",
         "value": 3.98,
@@ -16899,6 +17130,31 @@
         "period": "2026-12-09",
         "value": 3.99,
         "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
+      },
+      {
+        "period": "2026-12-10",
+        "value": 3.99,
+        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 3.99,
+        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 3.99,
+        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 3.99,
+        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 3.99,
+        "source_url": "https://fred.stlouisfed.org/series/IUDSOIA"
       }
     ],
     "note": "Sterling Overnight Index Average (FRED series IUDSOIA) — lãi suất THỊ TRƯỜNG qua đêm bám rất sát Bank Rate chính thức của Bank of England (không phải chính Bank Rate, nhưng chênh lệch thường dưới 0,1 điểm %) — dùng làm đại diện xu hướng chính sách tiền tệ Anh khi FRED không có series Bank Rate chính thức trực tiếp.",
@@ -16911,11 +17167,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2024-11-01",
-        "value": 0.23,
-        "source_url": "https://fred.stlouisfed.org/series/IRSTCI01JPM156N"
-      },
       {
         "period": "2024-12-01",
         "value": 0.23,
@@ -17030,6 +17281,11 @@
         "period": "2026-10-01",
         "value": 1.23,
         "source_url": "https://fred.stlouisfed.org/series/IRSTCI01JPM156N"
+      },
+      {
+        "period": "2026-11-01",
+        "value": 1.23,
+        "source_url": "https://fred.stlouisfed.org/series/IRSTCI01JPM156N"
       }
     ],
     "note": "Immediate Rates: Call Money/Interbank Rate cho Nhật Bản (FRED series IRSTCI01JPM156N) — lãi suất THỊ TRƯỜNG LIÊN NGÂN HÀNG bám sát mục tiêu chính sách của BOJ, KHÔNG PHẢI chính lãi suất điều hành chính thức BOJ công bố (BOJ neo lãi suất âm/gần 0 nhiều năm, chỉ mới thoát âm gần đây — số liệu này giúp thấy rõ thời điểm BOJ thực sự bắt đầu tăng lãi suất).",
@@ -17042,21 +17298,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-09",
-        "value": 4.88,
-        "source_url": "https://fred.stlouisfed.org/series/DGS10"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 4.98,
-        "source_url": "https://fred.stlouisfed.org/series/DGS10"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 5.1,
-        "source_url": "https://fred.stlouisfed.org/series/DGS10"
-      },
       {
         "period": "2026-11-13",
         "value": 5.15,
@@ -17151,6 +17392,26 @@
         "period": "2026-12-10",
         "value": 4.93,
         "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 4.88,
+        "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.86,
+        "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.84,
+        "source_url": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.9,
+        "source_url": "https://fred.stlouisfed.org/series/DGS10"
       }
     ],
     "note": "10-Year Treasury Constant Maturity Rate (FRED series DGS10) — lãi suất phi rủi ro tham chiếu toàn cầu, ảnh hưởng định giá mọi tài sản rủi ro (kể cả VN-Index) qua kênh chi phí vốn.",
@@ -17163,11 +17424,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2024-11-01",
-        "value": 2.31,
-        "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N"
-      },
       {
         "period": "2024-12-01",
         "value": 2.18,
@@ -17282,6 +17538,11 @@
         "period": "2026-10-01",
         "value": 3.42,
         "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N"
+      },
+      {
+        "period": "2026-11-01",
+        "value": 3.3,
+        "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N"
       }
     ],
     "note": "OECD Long-term interest rates cho Đức (FRED series IRLTLT01DEM156N) — TPCP Đức (Bund) là chuẩn tham chiếu lợi suất phi rủi ro của cả khối Eurozone (tương tự vai trò Treasury với Mỹ).",
@@ -17294,11 +17555,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2024-11-01",
-        "value": 1.05,
-        "source_url": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N"
-      },
       {
         "period": "2024-12-01",
         "value": 1.09,
@@ -17413,6 +17669,11 @@
         "period": "2026-10-01",
         "value": 2.75,
         "source_url": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N"
+      },
+      {
+        "period": "2026-11-01",
+        "value": 2.64,
+        "source_url": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N"
       }
     ],
     "note": "OECD Long-term interest rates cho Nhật Bản (FRED series IRLTLT01JPM156N) — Nhật giữ lợi suất cực thấp/gần 0 suốt nhiều năm (Yield Curve Control), nên xu hướng tăng gần đây là tín hiệu chính sách rất đáng chú ý.",
@@ -17425,11 +17686,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2024-11-01",
-        "value": 4.42,
-        "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N"
-      },
       {
         "period": "2024-12-01",
         "value": 4.43,
@@ -17543,6 +17799,11 @@
       {
         "period": "2026-10-01",
         "value": 5.34,
+        "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N"
+      },
+      {
+        "period": "2026-11-01",
+        "value": 5.2,
         "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N"
       }
     ],
@@ -18449,11 +18710,6 @@
     "auto_source": "fred",
     "series": [
       {
-        "period": "2024-11-01",
-        "value": -1.15,
-        "source_url": "https://fred.stlouisfed.org/series/INDPRO"
-      },
-      {
         "period": "2024-12-01",
         "value": -0.05,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
@@ -18545,27 +18801,32 @@
       },
       {
         "period": "2026-06-01",
-        "value": 0.94,
+        "value": 0.91,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-07-01",
-        "value": 0.92,
+        "value": 0.96,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-08-01",
-        "value": 1.14,
+        "value": 1.31,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-09-01",
-        "value": 1.67,
+        "value": 1.81,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-10-01",
-        "value": 1.66,
+        "value": 1.83,
+        "source_url": "https://fred.stlouisfed.org/series/INDPRO"
+      },
+      {
+        "period": "2026-11-01",
+        "value": 1.84,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       }
     ],
@@ -18579,21 +18840,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-09",
-        "value": 4.24,
-        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 4.3,
-        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 4.32,
-        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
-      },
       {
         "period": "2026-11-13",
         "value": 4.32,
@@ -18688,6 +18934,26 @@
         "period": "2026-12-10",
         "value": 4.36,
         "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 4.37,
+        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.39,
+        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.39,
+        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.39,
+        "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
       }
     ],
     "note": "3-Month Treasury Constant Maturity Rate (FRED series DGS3MO) — đầu ngắn đường cong lợi suất, dùng tính spread 10Y-3M (1 trong 2 chỉ báo đảo ngược đường cong kinh điển).",
@@ -18700,21 +18966,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-09",
-        "value": 4.38,
-        "source_url": "https://fred.stlouisfed.org/series/DGS1"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 4.56,
-        "source_url": "https://fred.stlouisfed.org/series/DGS1"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 4.65,
-        "source_url": "https://fred.stlouisfed.org/series/DGS1"
-      },
       {
         "period": "2026-11-13",
         "value": 4.65,
@@ -18809,6 +19060,26 @@
         "period": "2026-12-10",
         "value": 4.7,
         "source_url": "https://fred.stlouisfed.org/series/DGS1"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 4.69,
+        "source_url": "https://fred.stlouisfed.org/series/DGS1"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.69,
+        "source_url": "https://fred.stlouisfed.org/series/DGS1"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.67,
+        "source_url": "https://fred.stlouisfed.org/series/DGS1"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.69,
+        "source_url": "https://fred.stlouisfed.org/series/DGS1"
       }
     ],
     "note": "1-Year Treasury Constant Maturity Rate (FRED series DGS1) — điểm giữa đường cong, tham chiếu hiển thị đường cong lợi suất đầy đủ hơn.",
@@ -18821,21 +19092,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-09",
-        "value": 4.56,
-        "source_url": "https://fred.stlouisfed.org/series/DGS2"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 4.73,
-        "source_url": "https://fred.stlouisfed.org/series/DGS2"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 4.86,
-        "source_url": "https://fred.stlouisfed.org/series/DGS2"
-      },
       {
         "period": "2026-11-13",
         "value": 4.88,
@@ -18930,6 +19186,26 @@
         "period": "2026-12-10",
         "value": 4.78,
         "source_url": "https://fred.stlouisfed.org/series/DGS2"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 4.74,
+        "source_url": "https://fred.stlouisfed.org/series/DGS2"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.72,
+        "source_url": "https://fred.stlouisfed.org/series/DGS2"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.67,
+        "source_url": "https://fred.stlouisfed.org/series/DGS2"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.71,
+        "source_url": "https://fred.stlouisfed.org/series/DGS2"
       }
     ],
     "note": "2-Year Treasury Constant Maturity Rate (FRED series DGS2) — dùng tính spread 10Y-2Y, chỉ báo đảo ngược đường cong ĐƯỢC THEO DÕI NHIỀU NHẤT bởi thị trường tài chính toàn cầu.",
@@ -18942,21 +19218,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-09",
-        "value": 4.67,
-        "source_url": "https://fred.stlouisfed.org/series/DGS5"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 4.81,
-        "source_url": "https://fred.stlouisfed.org/series/DGS5"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 4.95,
-        "source_url": "https://fred.stlouisfed.org/series/DGS5"
-      },
       {
         "period": "2026-11-13",
         "value": 4.98,
@@ -19051,6 +19312,26 @@
         "period": "2026-12-10",
         "value": 4.78,
         "source_url": "https://fred.stlouisfed.org/series/DGS5"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 4.73,
+        "source_url": "https://fred.stlouisfed.org/series/DGS5"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.7,
+        "source_url": "https://fred.stlouisfed.org/series/DGS5"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.66,
+        "source_url": "https://fred.stlouisfed.org/series/DGS5"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.73,
+        "source_url": "https://fred.stlouisfed.org/series/DGS5"
       }
     ],
     "note": "5-Year Treasury Constant Maturity Rate (FRED series DGS5) — tham chiếu hiển thị đường cong lợi suất đầy đủ hơn.",
@@ -19063,21 +19344,6 @@
     "good_direction": "lower",
     "auto_source": "fred",
     "series": [
-      {
-        "period": "2026-11-09",
-        "value": 5.26,
-        "source_url": "https://fred.stlouisfed.org/series/DGS30"
-      },
-      {
-        "period": "2026-11-10",
-        "value": 5.35,
-        "source_url": "https://fred.stlouisfed.org/series/DGS30"
-      },
-      {
-        "period": "2026-11-12",
-        "value": 5.43,
-        "source_url": "https://fred.stlouisfed.org/series/DGS30"
-      },
       {
         "period": "2026-11-13",
         "value": 5.47,
@@ -19170,6 +19436,26 @@
       },
       {
         "period": "2026-12-10",
+        "value": 5.3,
+        "source_url": "https://fred.stlouisfed.org/series/DGS30"
+      },
+      {
+        "period": "2026-12-11",
+        "value": 5.26,
+        "source_url": "https://fred.stlouisfed.org/series/DGS30"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 5.24,
+        "source_url": "https://fred.stlouisfed.org/series/DGS30"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 5.24,
+        "source_url": "https://fred.stlouisfed.org/series/DGS30"
+      },
+      {
+        "period": "2026-12-16",
         "value": 5.3,
         "source_url": "https://fred.stlouisfed.org/series/DGS30"
       }
@@ -19316,11 +19602,6 @@
     "auto_source": "fred",
     "series": [
       {
-        "period": "2024-11-01",
-        "value": 2.23,
-        "source_url": "https://fred.stlouisfed.org/series/CP0000EZ19M086NEST"
-      },
-      {
         "period": "2024-12-01",
         "value": 2.43,
         "source_url": "https://fred.stlouisfed.org/series/CP0000EZ19M086NEST"
@@ -19433,6 +19714,11 @@
       {
         "period": "2026-10-01",
         "value": 4.01,
+        "source_url": "https://fred.stlouisfed.org/series/CP0000EZ19M086NEST"
+      },
+      {
+        "period": "2026-11-01",
+        "value": 3.63,
         "source_url": "https://fred.stlouisfed.org/series/CP0000EZ19M086NEST"
       }
     ],
@@ -22855,6 +23141,26 @@
         "period": "2026-12-08",
         "value": 0.0,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 0.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 0.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 0.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 0.0,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ]
   },
@@ -44601,6 +44907,11 @@
         "period": "2026-12-12",
         "value": 9.100000000000001,
         "source_url": "https://cake.vn/tien-gui/tien-gui-tieu-chuan"
+      },
+      {
+        "period": "2026-12-18",
+        "value": 9.100000000000001,
+        "source_url": "https://cake.vn/tien-gui/tien-gui-tieu-chuan"
       }
     ]
   },
@@ -45197,6 +45508,36 @@
         "period": "2026-12-12",
         "value": 26250.0,
         "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
+      },
+      {
+        "period": "2026-12-13",
+        "value": 26250.0,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 26180.0,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 26240.0,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 26260.0,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 26290.0,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
+      },
+      {
+        "period": "2026-12-18",
+        "value": 26250.0,
+        "source_url": "https://www.vietcombank.com.vn/vi-VN/Vietnam-Dong-Exchange-Rate"
       }
     ]
   },
@@ -45667,6 +46008,36 @@
       {
         "period": "2026-12-12",
         "value": 26255.0,
+        "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
+      },
+      {
+        "period": "2026-12-13",
+        "value": 26255.0,
+        "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 26242.0,
+        "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 26194.0,
+        "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 26173.0,
+        "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 26214.0,
+        "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
+      },
+      {
+        "period": "2026-12-18",
+        "value": 26262.0,
         "source_url": "https://chogia.vn/ngoai-te/usd-cho-den/"
       }
     ]
@@ -46289,6 +46660,11 @@
         "period": "2026-Q2",
         "value": -11101.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 908.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -46909,6 +47285,11 @@
       {
         "period": "2026-Q2",
         "value": 143586.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 167575.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -47531,6 +47912,11 @@
         "period": "2026-Q2",
         "value": 149083.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 162044.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -48151,6 +48537,11 @@
       {
         "period": "2026-Q2",
         "value": 8238.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 8707.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -48773,6 +49164,11 @@
         "period": "2026-Q2",
         "value": 11808.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 11822.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -49393,6 +49789,11 @@
       {
         "period": "2026-Q2",
         "value": 1327.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 1455.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -50015,6 +50416,11 @@
         "period": "2026-Q2",
         "value": 6983.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 8050.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -50636,6 +51042,11 @@
         "period": "2026-Q2",
         "value": 4250.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 5667.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -51176,6 +51587,11 @@
       {
         "period": "2026-Q2",
         "value": 628.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 580.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -51798,6 +52214,11 @@
         "period": "2026-Q2",
         "value": 1899.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 2346.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -52378,6 +52799,11 @@
       {
         "period": "2026-Q2",
         "value": -190.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": -227.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -53000,6 +53426,11 @@
         "period": "2026-Q2",
         "value": 6090.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 6380.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -53510,6 +53941,11 @@
       {
         "period": "2026-Q2",
         "value": 13.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": -6.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -54091,6 +54527,11 @@
       {
         "period": "2026-Q2",
         "value": -1518.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": -614.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -54713,6 +55154,11 @@
         "period": "2026-Q2",
         "value": -175.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 522.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -55333,6 +55779,11 @@
       {
         "period": "2026-Q2",
         "value": 9283.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": -2809.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -55955,6 +56406,11 @@
         "period": "2026-Q2",
         "value": 81.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": 445.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
   },
@@ -56575,6 +57031,11 @@
       {
         "period": "2026-Q2",
         "value": -81.0,
+        "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
+      },
+      {
+        "period": "2026-Q3",
+        "value": -445.0,
         "source_url": "https://dulieukinhte.com/du-lieu/can-can-thanh-toan-361"
       }
     ]
@@ -73205,22 +73666,27 @@
       },
       {
         "period": "2026-07",
-        "value": 156.834,
+        "value": 156.915,
         "source_url": "https://fred.stlouisfed.org/series/PPIFIS"
       },
       {
         "period": "2026-08",
-        "value": 157.482,
+        "value": 157.55,
         "source_url": "https://fred.stlouisfed.org/series/PPIFIS"
       },
       {
         "period": "2026-09",
-        "value": 159.699,
+        "value": 159.792,
         "source_url": "https://fred.stlouisfed.org/series/PPIFIS"
       },
       {
         "period": "2026-10",
-        "value": 160.254,
+        "value": 159.931,
+        "source_url": "https://fred.stlouisfed.org/series/PPIFIS"
+      },
+      {
+        "period": "2026-11",
+        "value": 159.731,
         "source_url": "https://fred.stlouisfed.org/series/PPIFIS"
       }
     ]
@@ -73924,22 +74390,27 @@
       },
       {
         "period": "2026-07",
-        "value": 284.837,
+        "value": 284.903,
         "source_url": "https://fred.stlouisfed.org/series/PPIACO"
       },
       {
         "period": "2026-08",
-        "value": 287.522,
+        "value": 287.689,
         "source_url": "https://fred.stlouisfed.org/series/PPIACO"
       },
       {
         "period": "2026-09",
-        "value": 294.473,
+        "value": 294.808,
         "source_url": "https://fred.stlouisfed.org/series/PPIACO"
       },
       {
         "period": "2026-10",
-        "value": 293.921,
+        "value": 295.362,
+        "source_url": "https://fred.stlouisfed.org/series/PPIACO"
+      },
+      {
+        "period": "2026-11",
+        "value": 290.869,
         "source_url": "https://fred.stlouisfed.org/series/PPIACO"
       }
     ]
@@ -74643,22 +75114,27 @@
       },
       {
         "period": "2026-07",
-        "value": 288.771,
+        "value": 288.854,
         "source_url": "https://fred.stlouisfed.org/series/PPIIDC"
       },
       {
         "period": "2026-08",
-        "value": 292.744,
+        "value": 292.948,
         "source_url": "https://fred.stlouisfed.org/series/PPIIDC"
       },
       {
         "period": "2026-09",
-        "value": 300.849,
+        "value": 301.105,
         "source_url": "https://fred.stlouisfed.org/series/PPIIDC"
       },
       {
         "period": "2026-10",
-        "value": 299.89,
+        "value": 301.662,
+        "source_url": "https://fred.stlouisfed.org/series/PPIIDC"
+      },
+      {
+        "period": "2026-11",
+        "value": 296.676,
         "source_url": "https://fred.stlouisfed.org/series/PPIIDC"
       }
     ]
@@ -75367,12 +75843,17 @@
       },
       {
         "period": "2026-09",
-        "value": 152.2,
+        "value": 152.1,
         "source_url": "https://fred.stlouisfed.org/series/IR"
       },
       {
         "period": "2026-10",
-        "value": 153.8,
+        "value": 153.7,
+        "source_url": "https://fred.stlouisfed.org/series/IR"
+      },
+      {
+        "period": "2026-11",
+        "value": 154.9,
         "source_url": "https://fred.stlouisfed.org/series/IR"
       }
     ]
@@ -76081,12 +76562,17 @@
       },
       {
         "period": "2026-09",
-        "value": 171.0,
+        "value": 170.9,
         "source_url": "https://fred.stlouisfed.org/series/IQ"
       },
       {
         "period": "2026-10",
-        "value": 172.9,
+        "value": 173.2,
+        "source_url": "https://fred.stlouisfed.org/series/IQ"
+      },
+      {
+        "period": "2026-11",
+        "value": 172.0,
         "source_url": "https://fred.stlouisfed.org/series/IQ"
       }
     ]
@@ -76745,12 +77231,12 @@
       },
       {
         "period": "2025-10",
-        "value": 700427.0,
+        "value": 700408.0,
         "source_url": "https://fred.stlouisfed.org/series/RSAFS"
       },
       {
         "period": "2025-11",
-        "value": 705453.0,
+        "value": 704706.0,
         "source_url": "https://fred.stlouisfed.org/series/RSAFS"
       },
       {
@@ -76800,12 +77286,17 @@
       },
       {
         "period": "2026-09",
-        "value": 746637.0,
+        "value": 746553.0,
         "source_url": "https://fred.stlouisfed.org/series/RSAFS"
       },
       {
         "period": "2026-10",
-        "value": 748220.0,
+        "value": 748693.0,
+        "source_url": "https://fred.stlouisfed.org/series/RSAFS"
+      },
+      {
+        "period": "2026-11",
+        "value": 748738.0,
         "source_url": "https://fred.stlouisfed.org/series/RSAFS"
       }
     ]
@@ -79691,7 +80182,7 @@
       },
       {
         "period": "2026-12",
-        "value": 85.2933,
+        "value": 83.2145,
         "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO"
       }
     ]
@@ -80420,7 +80911,7 @@
       },
       {
         "period": "2026-12",
-        "value": 3.464,
+        "value": 3.4285,
         "source_url": "https://fred.stlouisfed.org/series/GASREGW"
       }
     ]
@@ -82592,7 +83083,7 @@
       },
       {
         "period": "2026-12",
-        "value": 5.0112,
+        "value": 4.9642,
         "source_url": "https://fred.stlouisfed.org/series/DGS10"
       }
     ]
@@ -83321,7 +83812,7 @@
       },
       {
         "period": "2026-12",
-        "value": 0.1889,
+        "value": 0.1831,
         "source_url": "https://fred.stlouisfed.org/series/T10Y2Y"
       }
     ]
@@ -84050,7 +84541,7 @@
       },
       {
         "period": "2026-12",
-        "value": 3.4168,
+        "value": 3.267,
         "source_url": "https://fred.stlouisfed.org/series/DDFUELUSGULF"
       }
     ]
@@ -84779,7 +85270,7 @@
       },
       {
         "period": "2026-12",
-        "value": 2.4882,
+        "value": 2.4435,
         "source_url": "https://fred.stlouisfed.org/series/DGASUSGULF"
       }
     ]
@@ -85508,7 +85999,7 @@
       },
       {
         "period": "2026-12",
-        "value": 98.8417,
+        "value": 93.7782,
         "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       }
     ]
@@ -86956,7 +87447,7 @@
       },
       {
         "period": "2026-12",
-        "value": 6740440.0,
+        "value": 6743519.6667,
         "source_url": "https://fred.stlouisfed.org/series/WALCL"
       }
     ]
@@ -87685,7 +88176,7 @@
       },
       {
         "period": "2026-12",
-        "value": 4599578.0,
+        "value": 4601930.3333,
         "source_url": "https://fred.stlouisfed.org/series/TREAST"
       }
     ]
@@ -88414,7 +88905,7 @@
       },
       {
         "period": "2026-12",
-        "value": 1869590.0,
+        "value": 1869527.3333,
         "source_url": "https://fred.stlouisfed.org/series/WSHOMCB"
       }
     ]
@@ -89143,7 +89634,7 @@
       },
       {
         "period": "2026-12",
-        "value": 2948858.5,
+        "value": 2964476.6667,
         "source_url": "https://fred.stlouisfed.org/series/WRESBAL"
       }
     ]
@@ -89872,7 +90363,7 @@
       },
       {
         "period": "2026-12",
-        "value": 332008.0,
+        "value": 334491.3333,
         "source_url": "https://fred.stlouisfed.org/series/WLRRAL"
       }
     ]
@@ -90601,7 +91092,7 @@
       },
       {
         "period": "2026-12",
-        "value": 915109.5,
+        "value": 893298.3333,
         "source_url": "https://fred.stlouisfed.org/series/WTREGEN"
       }
     ]
@@ -91330,7 +91821,7 @@
       },
       {
         "period": "2026-12",
-        "value": 5891667.0,
+        "value": 5895169.0,
         "source_url": "https://fred.stlouisfed.org/series/ECBASSETSW"
       }
     ]
@@ -92273,27 +92764,32 @@
       },
       {
         "period": "2026-06",
-        "value": 101.9827,
+        "value": 101.9524,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-07",
-        "value": 102.2082,
+        "value": 102.2517,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-08",
-        "value": 102.0644,
+        "value": 102.236,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-09",
-        "value": 102.6785,
+        "value": 102.8173,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       },
       {
         "period": "2026-10",
-        "value": 102.2421,
+        "value": 102.4152,
+        "source_url": "https://fred.stlouisfed.org/series/INDPRO"
+      },
+      {
+        "period": "2026-11",
+        "value": 102.2902,
         "source_url": "https://fred.stlouisfed.org/series/INDPRO"
       }
     ]
@@ -93746,7 +94242,7 @@
       },
       {
         "period": "2026-12",
-        "value": 193000.0,
+        "value": 188000.0,
         "source_url": "https://fred.stlouisfed.org/series/ICSA"
       }
     ]
@@ -96637,7 +97133,7 @@
       },
       {
         "period": "2026-12",
-        "value": 4.8163,
+        "value": 4.7808,
         "source_url": "https://fred.stlouisfed.org/series/DGS2"
       }
     ]
@@ -97366,7 +97862,7 @@
       },
       {
         "period": "2026-12",
-        "value": 2.8775,
+        "value": 2.8475,
         "source_url": "https://fred.stlouisfed.org/series/DFII10"
       }
     ]
@@ -98095,7 +98591,7 @@
       },
       {
         "period": "2026-12",
-        "value": 2.1289,
+        "value": 2.1177,
         "source_url": "https://fred.stlouisfed.org/series/T10YIE"
       }
     ]
@@ -98109,7 +98605,7 @@
     "series": [
       {
         "period": "2023-12",
-        "value": 3.4636,
+        "value": 3.396,
         "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       },
       {
@@ -98289,7 +98785,7 @@
       },
       {
         "period": "2026-12",
-        "value": 3.5825,
+        "value": 3.6758,
         "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       }
     ]
@@ -98303,7 +98799,7 @@
     "series": [
       {
         "period": "2023-12",
-        "value": 1.0557,
+        "value": 1.053,
         "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
       },
       {
@@ -98483,7 +98979,7 @@
       },
       {
         "period": "2026-12",
-        "value": 0.9487,
+        "value": 0.9708,
         "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
       }
     ]
@@ -99212,7 +99708,7 @@
       },
       {
         "period": "2026-12",
-        "value": 124.4798,
+        "value": 124.6844,
         "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
       }
     ]
@@ -103161,6 +103657,26 @@
         "period": "2026-12-08",
         "value": 3.85,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.1,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.09,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.08,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.08,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ]
   },
@@ -103371,6 +103887,26 @@
         "period": "2026-12-08",
         "value": 3.91,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.2,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.2,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.19,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.2,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ]
   },
@@ -103581,6 +104117,26 @@
         "period": "2026-12-08",
         "value": 3.95,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.29,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.26,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.25,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.26,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ]
   },
@@ -103791,6 +104347,26 @@
         "period": "2026-12-08",
         "value": 4.05,
         "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-09-12-2026-.html"
+      },
+      {
+        "period": "2026-12-14",
+        "value": 4.44,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-15-12-2026-.html"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 4.43,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-16-12-2026-.html"
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.43,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-17-12-2026-.html"
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.45,
+        "source_url": "https://vira.org.vn/tin/Ban-tin-Kinh-te-Tai-chinh-ngay/Ban-tin-Kinh-te-Tai-chinh-ngay-18-12-2026-.html"
       }
     ]
   },
@@ -118030,6 +118606,26 @@
       {
         "period": "2026-12-11",
         "value": -734.7,
+        "source_url": "https://trading.vietcap.com.vn/iq/market"
+      },
+      {
+        "period": "2026-12-14",
+        "value": -399.18,
+        "source_url": "https://trading.vietcap.com.vn/iq/market"
+      },
+      {
+        "period": "2026-12-15",
+        "value": 122.9,
+        "source_url": "https://trading.vietcap.com.vn/iq/market"
+      },
+      {
+        "period": "2026-12-16",
+        "value": -588.69,
+        "source_url": "https://trading.vietcap.com.vn/iq/market"
+      },
+      {
+        "period": "2026-12-17",
+        "value": -746.71,
         "source_url": "https://trading.vietcap.com.vn/iq/market"
       }
     ]
