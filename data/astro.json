@@ -1,102 +1,102 @@
 {
-  "generatedAt": "2026-12-18 17:59 UTC",
+  "generatedAt": "2026-12-25 19:12 UTC",
   "positions": [
     {
       "name": "Mặt Trời",
-      "lon": 266.45,
-      "sign": "Nhân Mã",
-      "degInSign": 26.45,
+      "lon": 273.63,
+      "sign": "Ma Kết",
+      "degInSign": 3.63,
       "retrograde": false,
-      "house": 3
+      "house": 2
     },
     {
       "name": "Mặt Trăng",
-      "lon": 14.57,
-      "sign": "Bạch Dương",
-      "degInSign": 14.57,
+      "lon": 118.37,
+      "sign": "Cự Giải",
+      "degInSign": 28.37,
       "retrograde": false,
-      "house": 7
+      "house": 9
     },
     {
       "name": "Sao Thủy",
-      "lon": 258.66,
+      "lon": 269.68,
       "sign": "Nhân Mã",
-      "degInSign": 18.66,
+      "degInSign": 29.68,
       "retrograde": false,
-      "house": 3
+      "house": 2
     },
     {
       "name": "Sao Kim",
-      "lon": 220.65,
+      "lon": 227.07,
       "sign": "Bọ Cạp",
-      "degInSign": 10.65,
+      "degInSign": 17.07,
       "retrograde": false,
       "house": 1
     },
     {
       "name": "Sao Hỏa",
-      "lon": 157.08,
+      "lon": 158.57,
       "sign": "Xử Nữ",
-      "degInSign": 7.08,
+      "degInSign": 8.57,
       "retrograde": false,
-      "house": 11
+      "house": 10
     },
     {
       "name": "Sao Mộc",
-      "lon": 146.59,
+      "lon": 146.38,
       "sign": "Sư Tử",
-      "degInSign": 26.59,
+      "degInSign": 26.38,
       "retrograde": true,
-      "house": 11
+      "house": 10
     },
     {
       "name": "Sao Thổ",
-      "lon": 7.61,
+      "lon": 7.75,
       "sign": "Bạch Dương",
-      "degInSign": 7.61,
+      "degInSign": 7.75,
       "retrograde": false,
-      "house": 6
+      "house": 5
     },
     {
       "name": "Sao Thiên Vương",
-      "lon": 62.37,
+      "lon": 62.12,
       "sign": "Song Tử",
-      "degInSign": 2.37,
+      "degInSign": 2.12,
       "retrograde": true,
-      "house": 8
+      "house": 7
     },
     {
       "name": "Sao Hải Vương",
-      "lon": 1.24,
+      "lon": 1.28,
       "sign": "Bạch Dương",
-      "degInSign": 1.24,
+      "degInSign": 1.28,
       "retrograde": false,
-      "house": 6
+      "house": 5
     },
     {
       "name": "Sao Diêm Vương",
-      "lon": 303.6,
+      "lon": 303.79,
       "sign": "Bảo Bình",
-      "degInSign": 3.6,
+      "degInSign": 3.79,
       "retrograde": false,
-      "house": 4
+      "house": 3
     }
   ],
   "currentAspects": [
-    {
-      "a": "Mặt Trời",
-      "b": "Sao Mộc",
-      "aspect": "Tam hợp (Trine)",
-      "angle": 120,
-      "orb": 0.14,
-      "applying": false
-    },
     {
       "a": "Sao Thiên Vương",
       "b": "Sao Hải Vương",
       "aspect": "Lục phân (Sextile)",
       "angle": 60,
-      "orb": 1.13,
+      "orb": 0.84,
+      "applying": true
+    },
+    {
+      "a": "Sao Thủy",
+      "b": "Sao Hải Vương",
+      "aspect": "Vuông (Square)",
+      "angle": 90,
+      "orb": 1.6,
       "applying": true
     },
     {
@@ -104,7 +104,15 @@
       "b": "Sao Diêm Vương",
       "aspect": "Tam hợp (Trine)",
       "angle": 120,
-      "orb": 1.23,
+      "orb": 1.67,
+      "applying": false
+    },
+    {
+      "a": "Mặt Trời",
+      "b": "Sao Hải Vương",
+      "aspect": "Vuông (Square)",
+      "angle": 90,
+      "orb": 2.35,
       "applying": false
     },
     {
@@ -112,7 +120,15 @@
       "b": "Sao Diêm Vương",
       "aspect": "Lục phân (Sextile)",
       "angle": 60,
-      "orb": 2.36,
+      "orb": 2.51,
+      "applying": false
+    },
+    {
+      "a": "Mặt Trăng",
+      "b": "Sao Hải Vương",
+      "aspect": "Tam hợp (Trine)",
+      "angle": 120,
+      "orb": 2.91,
       "applying": false
     }
   ],
@@ -156,34 +172,6 @@
     }
   ],
   "dailyPressure": [
-    {
-      "date": "2026-12-18",
-      "score": 5.561
-    },
-    {
-      "date": "2026-12-19",
-      "score": 5.959
-    },
-    {
-      "date": "2026-12-20",
-      "score": 5.643
-    },
-    {
-      "date": "2026-12-21",
-      "score": 5.112
-    },
-    {
-      "date": "2026-12-22",
-      "score": 4.538
-    },
-    {
-      "date": "2026-12-23",
-      "score": 4.228
-    },
-    {
-      "date": "2026-12-24",
-      "score": 3.98
-    },
     {
       "date": "2026-12-25",
       "score": 3.502
@@ -579,33 +567,61 @@
     {
       "date": "2027-04-02",
       "score": 2.32
+    },
+    {
+      "date": "2027-04-03",
+      "score": 2.068
+    },
+    {
+      "date": "2027-04-04",
+      "score": 2.509
+    },
+    {
+      "date": "2027-04-05",
+      "score": 3.581
+    },
+    {
+      "date": "2027-04-06",
+      "score": 4.813
+    },
+    {
+      "date": "2027-04-07",
+      "score": 6.315
+    },
+    {
+      "date": "2027-04-08",
+      "score": 7.393
+    },
+    {
+      "date": "2027-04-09",
+      "score": 7.748
     }
   ],
   "marketVerdict": {
-    "label": "🔄 Đang thuận lợi nhưng có dấu hiệu CHUẨN BỊ ĐẢO CHIỀU GIẢM",
-    "colorKey": "reversal_down",
-    "currentScore": 5.561,
-    "nearTermAvg": 4.132,
-    "trend": -1.429,
-    "detail": "Điểm áp lực/thuận lợi hôm nay: +5.56 · Trung bình 10 ngày tới: +4.13 (đang xấu đi +1.43 điểm). Điểm dương = nghiêng thuận lợi (nhiều góc chiếu hài hòa/ít nghịch hành), điểm âm = nghiêng áp lực (nhiều góc chiếu căng thẳng/nhiều hành tinh nghịch hành cùng lúc). Đây là chỉ số TỔNG HỢP nhiều tín hiệu cùng lúc, không phải chỉ 1 sự kiện đơn lẻ — có thể trái chiều với 1 sự kiện cụ thể trong bảng dự báo bên dưới nếu các tín hiệu khác đang mạnh hơn."
+    "label": "✅ Đang THUẬN LỢI",
+    "colorKey": "favorable",
+    "currentScore": 3.502,
+    "nearTermAvg": 3.029,
+    "trend": -0.473,
+    "detail": "Điểm áp lực/thuận lợi hôm nay: +3.50 · Trung bình 10 ngày tới: +3.03 (đang xấu đi +0.47 điểm). Điểm dương = nghiêng thuận lợi (nhiều góc chiếu hài hòa/ít nghịch hành), điểm âm = nghiêng áp lực (nhiều góc chiếu căng thẳng/nhiều hành tinh nghịch hành cùng lúc). Đây là chỉ số TỔNG HỢP nhiều tín hiệu cùng lúc, không phải chỉ 1 sự kiện đơn lẻ — có thể trái chiều với 1 sự kiện cụ thể trong bảng dự báo bên dưới nếu các tín hiệu khác đang mạnh hơn."
   },
   "houses": {
     "locationName": "TP. Hồ Chí Minh",
-    "ascendant": 193.97,
-    "midheaven": 102.8,
+    "ascendant": 218.72,
+    "midheaven": 126.75,
     "cusps": [
-      193.97,
-      223.97,
-      253.97,
-      283.97,
-      313.97,
-      343.97,
-      13.97,
-      43.97,
-      73.97,
-      103.97,
-      133.97,
-      163.97
+      218.72,
+      248.72,
+      278.72,
+      308.72,
+      338.72,
+      8.72,
+      38.72,
+      68.72,
+      98.72,
+      128.72,
+      158.72,
+      188.72
     ],
     "meanings": {
       "1": "Bản ngã/Diện mạo — hình ảnh, động lượng ban đầu của thị trường",
@@ -739,35 +755,20 @@
     ],
     "aspectLines": [],
     "houseLines": [
-      "Sao Thiên Vương đang ở Nhà 8 (Tài chính chung/Nợ — NỢ, thuế, tiền người khác, khủng hoảng/chuyển đổi) — chủ đề của hành tinh này (\"biến động đột ngột/cú sốc, nhóm công nghệ\") đang được nhấn mạnh trong lĩnh vực Nhà 8."
+      "Mặt Trời đang ở Nhà 2 (Tài sản/Tiền bạc — tài sản hữu hình, giá trị, dòng tiền cá nhân/doanh nghiệp) — chủ đề của hành tinh này (\"xu hướng chính, niềm tin thị trường\") đang được nhấn mạnh trong lĩnh vực Nhà 2.",
+      "Sao Thủy đang ở Nhà 2 (Tài sản/Tiền bạc — tài sản hữu hình, giá trị, dòng tiền cá nhân/doanh nghiệp) — chủ đề của hành tinh này (\"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\") đang được nhấn mạnh trong lĩnh vực Nhà 2.",
+      "Sao Thổ đang ở Nhà 5 (Đầu cơ/Rủi ro — ĐẦU CƠ, cờ bạc tài chính, khẩu vị rủi ro) — chủ đề của hành tinh này (\"thắt chặt, kỷ luật, rủi ro suy thoái/khủng hoảng\") đang được nhấn mạnh trong lĩnh vực Nhà 5.",
+      "Sao Hải Vương đang ở Nhà 5 (Đầu cơ/Rủi ro — ĐẦU CƠ, cờ bạc tài chính, khẩu vị rủi ro) — chủ đề của hành tinh này (\"thông tin nhiễu loạn/tin đồn, bong bóng định giá, tâm lý mơ hồ/ảo tưởng thị trường\") đang được nhấn mạnh trong lĩnh vực Nhà 5."
     ]
   },
   "forecastTimeline": [
     {
-      "date": "2026-12-19",
-      "type": "aspect",
-      "title": "Sao Thủy Lục phân (Sextile) Sao Thiên Vương (lá số VN-Index)",
-      "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thiên Vương trong lá số VN-Index — liên quan \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" tác động trực tiếp lên chủ đề \"biến động đột ngột/cú sốc, nhóm công nghệ\" của chính VN-Index — thường tạo CƠ HỘI nhẹ nhàng, ít biến động mạnh.",
-      "sentiment": "positive",
-      "netScore": 5.959,
-      "netTrend": "up"
-    },
-    {
-      "date": "2026-12-24",
-      "type": "aspect",
-      "title": "Sao Kim Tam hợp (Trine) Sao Thủy (lá số VN-Index)",
-      "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thủy trong lá số VN-Index — liên quan \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" tác động trực tiếp lên chủ đề \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
-      "sentiment": "positive",
-      "netScore": 3.98,
-      "netTrend": "down"
-    },
-    {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "type": "aspect",
       "title": "Sao Kim Vuông (Square) Sao Kim (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Kim trong lá số VN-Index — liên quan \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" tác động trực tiếp lên chủ đề \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" của chính VN-Index — thường tạo CĂNG THẲNG/xung đột, liên quan tới biến động mạnh hoặc thời điểm đảo chiều đột ngột.",
       "sentiment": "tension",
-      "netScore": 3.015,
+      "netScore": 2.713,
       "netTrend": "down"
     },
     {
@@ -800,6 +801,15 @@
     {
       "date": "2027-01-12",
       "type": "aspect",
+      "title": "Sao Kim Tam hợp (Trine) Mặt Trời (lá số VN-Index)",
+      "interpretation": "Hành tinh transit chạm đúng vị trí Mặt Trời trong lá số VN-Index — liên quan \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" tác động trực tiếp lên chủ đề \"xu hướng chính, niềm tin thị trường\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
+      "sentiment": "positive",
+      "netScore": 4.475,
+      "netTrend": "up"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "aspect",
       "title": "Sao Kim Lục phân (Sextile) Sao Hải Vương (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Hải Vương trong lá số VN-Index — liên quan \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" tác động trực tiếp lên chủ đề \"thông tin nhiễu loạn/tin đồn, bong bóng định giá, tâm lý mơ hồ/ảo tưởng thị trường\" của chính VN-Index — thường tạo CƠ HỘI nhẹ nhàng, ít biến động mạnh.",
       "sentiment": "positive",
@@ -807,22 +817,22 @@
       "netTrend": "up"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-13",
       "type": "aspect",
       "title": "Sao Thủy Tam hợp (Trine) Sao Thổ (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thổ trong lá số VN-Index — liên quan \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" tác động trực tiếp lên chủ đề \"thắt chặt, kỷ luật, rủi ro suy thoái/khủng hoảng\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
       "sentiment": "positive",
-      "netScore": 4.475,
+      "netScore": 4.498,
       "netTrend": "up"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-16",
       "type": "aspect",
-      "title": "Sao Kim Tam hợp (Trine) Mặt Trời (lá số VN-Index)",
-      "interpretation": "Hành tinh transit chạm đúng vị trí Mặt Trời trong lá số VN-Index — liên quan \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" tác động trực tiếp lên chủ đề \"xu hướng chính, niềm tin thị trường\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
-      "sentiment": "positive",
-      "netScore": 4.475,
-      "netTrend": "up"
+      "title": "Sao Thủy Hợp (Conjunction) Sao Hải Vương (lá số VN-Index)",
+      "interpretation": "Hành tinh transit chạm đúng vị trí Sao Hải Vương trong lá số VN-Index — liên quan \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" tác động trực tiếp lên chủ đề \"thông tin nhiễu loạn/tin đồn, bong bóng định giá, tâm lý mơ hồ/ảo tưởng thị trường\" của chính VN-Index — thường đánh dấu điểm KHỞI ĐẦU của 1 chu kỳ/xu hướng mới liên quan tới 2 lĩnh vực này.",
+      "sentiment": "neutral",
+      "netScore": 3.864,
+      "netTrend": "down"
     },
     {
       "date": "2027-01-16",
@@ -843,12 +853,12 @@
       "netTrend": "up"
     },
     {
-      "date": "2027-01-19",
+      "date": "2027-01-20",
       "type": "aspect",
       "title": "Mặt Trời Tam hợp (Trine) Sao Thổ (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thổ trong lá số VN-Index — liên quan \"xu hướng chính, niềm tin thị trường\" tác động trực tiếp lên chủ đề \"thắt chặt, kỷ luật, rủi ro suy thoái/khủng hoảng\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
       "sentiment": "positive",
-      "netScore": 4.902,
+      "netScore": 5.007,
       "netTrend": "up"
     },
     {
@@ -870,12 +880,12 @@
       "netTrend": "up"
     },
     {
-      "date": "2027-01-25",
+      "date": "2027-01-26",
       "type": "aspect",
       "title": "Mặt Trời Tam hợp (Trine) Sao Mộc (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Mộc trong lá số VN-Index — liên quan \"xu hướng chính, niềm tin thị trường\" tác động trực tiếp lên chủ đề \"mở rộng, tăng trưởng, tâm lý lạc quan\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
       "sentiment": "positive",
-      "netScore": 4.793,
+      "netScore": 4.817,
       "netTrend": "up"
     },
     {
@@ -925,12 +935,12 @@
       "netTrend": "down"
     },
     {
-      "date": "2027-02-07",
+      "date": "2027-02-08",
       "type": "aspect",
       "title": "Sao Thủy Vuông (Square) Sao Mộc (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Mộc trong lá số VN-Index — liên quan \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" tác động trực tiếp lên chủ đề \"mở rộng, tăng trưởng, tâm lý lạc quan\" của chính VN-Index — thường tạo CĂNG THẲNG/xung đột, liên quan tới biến động mạnh hoặc thời điểm đảo chiều đột ngột.",
       "sentiment": "tension",
-      "netScore": 0.018,
+      "netScore": -0.04,
       "netTrend": "down"
     },
     {
@@ -1007,12 +1017,12 @@
       "netTrend": "down"
     },
     {
-      "date": "2027-02-28",
+      "date": "2027-03-01",
       "type": "aspect",
       "title": "Sao Kim Tam hợp (Trine) Sao Thổ (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thổ trong lá số VN-Index — liên quan \"định giá tài sản, nhóm ngành tiêu dùng/tài chính\" tác động trực tiếp lên chủ đề \"thắt chặt, kỷ luật, rủi ro suy thoái/khủng hoảng\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
       "sentiment": "positive",
-      "netScore": 0.313,
+      "netScore": 0.515,
       "netTrend": "up"
     },
     {
@@ -1043,12 +1053,12 @@
       "netTrend": "up"
     },
     {
-      "date": "2027-03-06",
+      "date": "2027-03-07",
       "type": "aspect",
       "title": "Mặt Trời Tam hợp (Trine) Sao Thủy (lá số VN-Index)",
       "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thủy trong lá số VN-Index — liên quan \"xu hướng chính, niềm tin thị trường\" tác động trực tiếp lên chủ đề \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" của chính VN-Index — thường tạo sự HÀI HÒA/thuận lợi, liên quan tới giai đoạn ổn định hoặc tăng trưởng êm.",
       "sentiment": "positive",
-      "netScore": 2.694,
+      "netScore": 3.142,
       "netTrend": "up"
     },
     {
@@ -1077,38 +1087,28 @@
       "sentiment": "positive",
       "netScore": 2.64,
       "netTrend": "up"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "aspect",
+      "title": "Mặt Trời Lục phân (Sextile) Sao Thổ (lá số VN-Index)",
+      "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thổ trong lá số VN-Index — liên quan \"xu hướng chính, niềm tin thị trường\" tác động trực tiếp lên chủ đề \"thắt chặt, kỷ luật, rủi ro suy thoái/khủng hoảng\" của chính VN-Index — thường tạo CƠ HỘI nhẹ nhàng, ít biến động mạnh.",
+      "sentiment": "positive",
+      "netScore": 3.065,
+      "netTrend": "up"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "aspect",
+      "title": "Sao Thổ Vuông (Square) Sao Thủy (lá số VN-Index)",
+      "interpretation": "Hành tinh transit chạm đúng vị trí Sao Thủy trong lá số VN-Index — liên quan \"thắt chặt, kỷ luật, rủi ro suy thoái/khủng hoảng\" tác động trực tiếp lên chủ đề \"dòng thông tin, thanh khoản, khối lượng giao dịch, hành vi mua/bán của nhà đầu tư\" của chính VN-Index — thường tạo CĂNG THẲNG/xung đột, liên quan tới biến động mạnh hoặc thời điểm đảo chiều đột ngột.",
+      "sentiment": "tension",
+      "netScore": 3.237,
+      "netTrend": "up"
     }
   ],
   "backtest": {
     "astro": [
-      {
-        "date": "2016-12-20",
-        "score": -0.11
-      },
-      {
-        "date": "2016-12-21",
-        "score": -0.422
-      },
-      {
-        "date": "2016-12-22",
-        "score": -0.614
-      },
-      {
-        "date": "2016-12-23",
-        "score": -0.744
-      },
-      {
-        "date": "2016-12-24",
-        "score": -0.547
-      },
-      {
-        "date": "2016-12-25",
-        "score": -0.257
-      },
-      {
-        "date": "2016-12-26",
-        "score": -0.057
-      },
       {
         "date": "2016-12-27",
         "score": 0.061
@@ -15684,29 +15684,37 @@
       {
         "date": "2026-12-18",
         "score": 5.561
+      },
+      {
+        "date": "2026-12-19",
+        "score": 5.959
+      },
+      {
+        "date": "2026-12-20",
+        "score": 5.643
+      },
+      {
+        "date": "2026-12-21",
+        "score": 5.112
+      },
+      {
+        "date": "2026-12-22",
+        "score": 4.538
+      },
+      {
+        "date": "2026-12-23",
+        "score": 4.228
+      },
+      {
+        "date": "2026-12-24",
+        "score": 3.98
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.502
       }
     ],
     "vnindex": [
-      {
-        "date": "2016-12-15",
-        "close": 665.92
-      },
-      {
-        "date": "2016-12-16",
-        "close": 675.16
-      },
-      {
-        "date": "2016-12-19",
-        "close": 674.33
-      },
-      {
-        "date": "2016-12-20",
-        "close": 662.66
-      },
-      {
-        "date": "2016-12-21",
-        "close": 666.94
-      },
       {
         "date": "2016-12-22",
         "close": 664.15
@@ -25678,29 +25686,29 @@
       {
         "date": "2026-12-17",
         "close": 1648.63
+      },
+      {
+        "date": "2026-12-18",
+        "close": 1643.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 1618.66
+      },
+      {
+        "date": "2026-12-22",
+        "close": 1619.59
+      },
+      {
+        "date": "2026-12-23",
+        "close": 1605.59
+      },
+      {
+        "date": "2026-12-24",
+        "close": 1571.11
       }
     ],
     "vnindexNoVin": [
-      {
-        "date": "2016-12-15",
-        "close": 493.359618
-      },
-      {
-        "date": "2016-12-16",
-        "close": 503.355209
-      },
-      {
-        "date": "2016-12-19",
-        "close": 501.25586
-      },
-      {
-        "date": "2016-12-20",
-        "close": 493.915869
-      },
-      {
-        "date": "2016-12-21",
-        "close": 494.832785
-      },
       {
         "date": "2016-12-22",
         "close": 495.246121
